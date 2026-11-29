@@ -6,6 +6,7 @@ category: works
 preview: slot-machine.jpg
 date: 1999-12-01
 keywords: ['games', 'JavaScript', 'roulette']
+unlisted: true
 ---
 
 Slot machine and roulette implemented in JavaScript with 3D-rendered parts.
